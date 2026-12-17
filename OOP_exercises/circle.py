@@ -1,6 +1,6 @@
-#Cree una clase de Circle con:
-#Un atributo de radius (radio).
-#Un método de get_area que retorne su área.
+#Create a class "Circle" with the following characteristics:
+# An attribute radius
+# A method get_area that returns its area.
 from math import pi
 
 class Circle():
