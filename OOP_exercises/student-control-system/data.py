@@ -93,6 +93,6 @@ def import_data_from_csv(append,student_records=[]):
         return student_records
 
     except TypeError:
-        return []
+        return student_records
 
 
