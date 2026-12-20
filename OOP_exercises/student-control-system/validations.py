@@ -57,15 +57,12 @@ def student_exists(student_records, new_student, reading_from_file=False):
     try:
         for existent_student in student_records:
             
-            existent_student=existent_student.student_to_dict()
-
-            if new_student.name==existent_student and new_student.section==existent_student.section:
+            if new_student.name==existent_student.name and new_student.section==existent_student.section:
                 if reading_from_file:
                     return True
                 elif student_exists:
                     raise ValueError(f'Student {new_student.name} already exists in section {new_student.section}.')
         
-
                 
     except ValueError as error:
         raise error
