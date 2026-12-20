@@ -64,11 +64,7 @@ def main():
     my_bus=Bus(10)
 
     while True:
-        try:
-            menu(my_bus)
-
-        except ValueError as error:
-            print(error)
+        menu(my_bus)
 
 if __name__=="__main__":
     main()
