@@ -99,11 +99,11 @@ def show_failed_students(student_records):
     failed_students=0
 
     for student in student_records:
-        failed_students+=1
+        
         failed_subjects=student.failed_subjects()
 
         if len(failed_subjects)>0:
-
+            failed_students+=1
             print(f'{student.name} section {student.section} failed: ')
             for subject in failed_subjects.keys():                
                 print(f'{subject:<5}: {failed_subjects[subject]}')

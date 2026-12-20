@@ -1,5 +1,4 @@
 #adding regular expressions modules for validation
-from students import Student
 import re
 
 #Validates if a grade is a value between 1-100 and prompts
@@ -53,19 +52,18 @@ def is_section_valid():
             raise ValueError(error)
 
 
-def student_exists(student_records, student, reading_from_file=False):
+def student_exists(student_records, new_student, reading_from_file=False):
 
     try:
-        new_student=student.student_to_dict()
         for existent_student in student_records:
             
             existent_student=existent_student.student_to_dict()
 
-            if (new_student['full_name']==existent_student['full_name'] and new_student['section']==existent_student['section']):
+            if new_student.name==existent_student and new_student.section==existent_student.section:
                 if reading_from_file:
                     return True
                 elif student_exists:
-                    raise ValueError(f'Student {student.name} already exists in section {student.section}.')
+                    raise ValueError(f'Student {new_student.name} already exists in section {new_student.section}.')
         
 
                 
