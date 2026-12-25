@@ -46,7 +46,7 @@ class Human:
         self.right_leg= right_leg
         self.left_leg=left_leg
 
-    def made_a_human(self):
+    def announce_creation(self):
         print("A human has been created")
 
 
