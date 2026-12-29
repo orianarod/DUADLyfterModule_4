@@ -23,14 +23,14 @@ class Arm:
         self.hand=hand
 
 
-class Foot:
+class Feet:
     def __init__(self):
             pass
 
 
 class Leg:
-    def __init__(self,foot):
-        self.foot=foot
+    def __init__(self,feet):
+        self.feet=feet
 
 
 class Torso:
@@ -61,14 +61,14 @@ def main():
 
     torso=Torso(right_arm,left_arm)
 
-    right_foot=Foot()
+    right_foot=Feet()
     right_leg=Leg(right_foot)
 
-    left_foot=Foot()
+    left_foot=Feet()
     left_leg=Leg(left_foot)
 
     human=Human(head, torso, right_leg, left_leg)
-    human.made_a_human()
+    human.announce_creation()
 
 
 if __name__=='__main__':

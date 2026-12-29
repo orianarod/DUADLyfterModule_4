@@ -17,7 +17,7 @@ def get_file_path(data_operation):
             if not re.match(pattern, file_name): #evaluating file name format
                 raise ValueError("File name doesn't follow the appropriate format.")
 
-            file_path=f'{folder_path}\{file_name}.csv'
+            file_path=f'{folder_path}/{file_name}.csv'
 
             if Path(file_path).exists() and data_operation=="export":
                 raise FileExistsError(f'Another file exists with the name {file_name}.')

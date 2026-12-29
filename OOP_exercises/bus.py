@@ -38,6 +38,7 @@ def menu(bus):
         option = int(input("Select and option: ").strip())
 
         if option not in [1,2,3]:
+            
             raise ValueError("Invalid input")
 
         match option:
@@ -56,9 +57,8 @@ def menu(bus):
 
     except ValueError as error:
         print("Answer must be 1, 2 or 3")
-        raise ValueError
-
-    
+        input()
+        
 
 def main():
     my_bus=Bus(10)
